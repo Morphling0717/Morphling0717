@@ -133,55 +133,56 @@
 
     
     <rect x="28" y="62" width="726" height="304" rx="10" fill="#0d1224" stroke="#1c2645" stroke-width="1.1" />
-    <text x="48" y="90" class="mono" font-size="11.5" font-weight="700" fill="#C5D2EE" letter-spacing="1.4">COMMITS BY HOUR <tspan fill="#68799E" font-weight="500">(Asia/Kuala_Lumpur · 47 commits)</tspan></text>
+    <text x="48" y="90" class="mono" font-size="11.5" font-weight="700" fill="#C5D2EE" letter-spacing="1.4">COMMITS BY HOUR <tspan fill="#68799E" font-weight="500">(Asia/Kuala_Lumpur · 344 commits)</tspan></text>
 
     <rect x="608" y="75" width="128" height="22" rx="4" fill="#FF2A4B" fill-opacity="0.18" stroke="#FF2A4B" stroke-width="1" />
-    <text x="672" y="89.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#FF8599" letter-spacing="1.2">PEAK 12:00</text>
+    <text x="672" y="89.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#FF8599" letter-spacing="1.2">PEAK 00:00</text>
 
     <line x1="48" y1="326" x2="731.5999999999999" y2="326" stroke="#1c2645" stroke-dasharray="" stroke-width="1" /><line x1="48" y1="278.5" x2="731.5999999999999" y2="278.5" stroke="#1c2645" stroke-dasharray="3 5" stroke-width="1" /><line x1="48" y1="231" x2="731.5999999999999" y2="231" stroke="#1c2645" stroke-dasharray="3 5" stroke-width="1" /><line x1="48" y1="183.5" x2="731.5999999999999" y2="183.5" stroke="#1c2645" stroke-dasharray="3 5" stroke-width="1" /><line x1="48" y1="136" x2="731.5999999999999" y2="136" stroke="#1c2645" stroke-dasharray="3 5" stroke-width="1" />
     
       <g>
-        <rect x="54" y="220" width="20" height="106" rx="3" fill="url(#act-xxl-v)">
-          <animate attributeName="height" from="0" to="106" dur="0.45s" fill="freeze" />
-          <animate attributeName="y" from="326" to="220" dur="0.45s" fill="freeze" />
+        <rect x="54" y="136" width="20" height="190" rx="3" fill="url(#act-scarf-v)" filter="url(#act-glow-s)">
+          <animate attributeName="height" from="0" to="190" dur="0.45s" fill="freeze" />
+          <animate attributeName="y" from="326" to="136" dur="0.45s" fill="freeze" />
         </rect>
-        <rect x="54" y="215" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
-        
-        <text x="64" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">00</text>
+        <rect x="54" y="131" width="20" height="2.4" rx="1" fill="#FF7A90" opacity="0.9" />
+        <rect x="45" y="112" width="38" height="15" rx="3.5" fill="#05070e" stroke="#FF2A4B" stroke-width="0.9" />
+           <text x="64" y="123" text-anchor="middle" class="mono" font-size="9.5" font-weight="800" fill="#FF8599">33</text>
+        <text x="64" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#FF8599">00</text>
       </g>
       <g>
-        <rect x="82.4" y="220" width="20" height="106" rx="3" fill="url(#act-xxl-v)">
-          <animate attributeName="height" from="0" to="106" dur="0.48s" fill="freeze" />
-          <animate attributeName="y" from="326" to="220" dur="0.48s" fill="freeze" />
+        <rect x="82.4" y="199" width="20" height="127" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="127" dur="0.48s" fill="freeze" />
+          <animate attributeName="y" from="326" to="199" dur="0.48s" fill="freeze" />
         </rect>
-        <rect x="82.4" y="215" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
-        
-        
-      </g>
-      <g>
-        <rect x="110.8" y="305" width="20" height="21" rx="3" fill="url(#act-xxl-v)">
-          <animate attributeName="height" from="0" to="21" dur="0.50s" fill="freeze" />
-          <animate attributeName="y" from="326" to="305" dur="0.50s" fill="freeze" />
-        </rect>
-        <rect x="110.8" y="300" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        <rect x="82.4" y="194" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
         
         
       </g>
       <g>
-        <rect x="139.2" y="323" width="20" height="3" rx="3" fill="url(#act-xxl-v)">
-          <animate attributeName="height" from="0" to="3" dur="0.53s" fill="freeze" />
-          <animate attributeName="y" from="326" to="323" dur="0.53s" fill="freeze" />
+        <rect x="110.8" y="268" width="20" height="58" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="58" dur="0.50s" fill="freeze" />
+          <animate attributeName="y" from="326" to="268" dur="0.50s" fill="freeze" />
         </rect>
-        <rect x="139.2" y="318" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        <rect x="110.8" y="263" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="139.2" y="286" width="20" height="40" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="40" dur="0.53s" fill="freeze" />
+          <animate attributeName="y" from="326" to="286" dur="0.53s" fill="freeze" />
+        </rect>
+        <rect x="139.2" y="281" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
         
         <text x="149.2" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">03</text>
       </g>
       <g>
-        <rect x="167.6" y="323" width="20" height="3" rx="3" fill="url(#act-xxl-v)">
-          <animate attributeName="height" from="0" to="3" dur="0.55s" fill="freeze" />
-          <animate attributeName="y" from="326" to="323" dur="0.55s" fill="freeze" />
+        <rect x="167.6" y="297" width="20" height="29" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="29" dur="0.55s" fill="freeze" />
+          <animate attributeName="y" from="326" to="297" dur="0.55s" fill="freeze" />
         </rect>
-        <rect x="167.6" y="318" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        <rect x="167.6" y="292" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
         
         
       </g>
@@ -195,11 +196,11 @@
         
       </g>
       <g>
-        <rect x="224.39999999999998" y="323" width="20" height="3" rx="3" fill="url(#act-xxl-v)">
-          <animate attributeName="height" from="0" to="3" dur="0.60s" fill="freeze" />
-          <animate attributeName="y" from="326" to="323" dur="0.60s" fill="freeze" />
+        <rect x="224.39999999999998" y="309" width="20" height="17" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="17" dur="0.60s" fill="freeze" />
+          <animate attributeName="y" from="326" to="309" dur="0.60s" fill="freeze" />
         </rect>
-        <rect x="224.39999999999998" y="318" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        <rect x="224.39999999999998" y="304" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
         
         <text x="234.39999999999998" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">06</text>
       </g>
@@ -213,147 +214,146 @@
         
       </g>
       <g>
-        <rect x="281.2" y="284" width="20" height="42" rx="3" fill="url(#act-xxl-v)">
-          <animate attributeName="height" from="0" to="42" dur="0.65s" fill="freeze" />
-          <animate attributeName="y" from="326" to="284" dur="0.65s" fill="freeze" />
+        <rect x="281.2" y="280" width="20" height="46" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="46" dur="0.65s" fill="freeze" />
+          <animate attributeName="y" from="326" to="280" dur="0.65s" fill="freeze" />
         </rect>
-        <rect x="281.2" y="279" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        <rect x="281.2" y="275" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
         
         
       </g>
       <g>
-        <rect x="309.6" y="284" width="20" height="42" rx="3" fill="url(#act-xxl-v)">
-          <animate attributeName="height" from="0" to="42" dur="0.68s" fill="freeze" />
-          <animate attributeName="y" from="326" to="284" dur="0.68s" fill="freeze" />
+        <rect x="309.6" y="291" width="20" height="35" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="35" dur="0.68s" fill="freeze" />
+          <animate attributeName="y" from="326" to="291" dur="0.68s" fill="freeze" />
         </rect>
-        <rect x="309.6" y="279" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        <rect x="309.6" y="286" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
         
         <text x="319.6" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">09</text>
       </g>
       <g>
-        <rect x="338" y="284" width="20" height="42" rx="3" fill="url(#act-xxl-v)">
-          <animate attributeName="height" from="0" to="42" dur="0.70s" fill="freeze" />
-          <animate attributeName="y" from="326" to="284" dur="0.70s" fill="freeze" />
+        <rect x="338" y="263" width="20" height="63" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="63" dur="0.70s" fill="freeze" />
+          <animate attributeName="y" from="326" to="263" dur="0.70s" fill="freeze" />
         </rect>
-        <rect x="338" y="279" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        <rect x="338" y="258" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
         
         
       </g>
       <g>
-        <rect x="366.4" y="323" width="20" height="3" rx="3" fill="url(#act-xxl-v)">
-          <animate attributeName="height" from="0" to="3" dur="0.73s" fill="freeze" />
-          <animate attributeName="y" from="326" to="323" dur="0.73s" fill="freeze" />
+        <rect x="366.4" y="188" width="20" height="138" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="138" dur="0.73s" fill="freeze" />
+          <animate attributeName="y" from="326" to="188" dur="0.73s" fill="freeze" />
         </rect>
-        <rect x="366.4" y="318" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        <rect x="366.4" y="183" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
         
         
       </g>
       <g>
-        <rect x="394.79999999999995" y="136" width="20" height="190" rx="3" fill="url(#act-scarf-v)" filter="url(#act-glow-s)">
-          <animate attributeName="height" from="0" to="190" dur="0.75s" fill="freeze" />
-          <animate attributeName="y" from="326" to="136" dur="0.75s" fill="freeze" />
+        <rect x="394.79999999999995" y="159" width="20" height="167" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="167" dur="0.75s" fill="freeze" />
+          <animate attributeName="y" from="326" to="159" dur="0.75s" fill="freeze" />
         </rect>
-        <rect x="394.79999999999995" y="131" width="20" height="2.4" rx="1" fill="#FF7A90" opacity="0.9" />
-        <rect x="385.79999999999995" y="112" width="38" height="15" rx="3.5" fill="#05070e" stroke="#FF2A4B" stroke-width="0.9" />
-           <text x="404.79999999999995" y="123" text-anchor="middle" class="mono" font-size="9.5" font-weight="800" fill="#FF8599">9</text>
-        <text x="404.79999999999995" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#FF8599">12</text>
+        <rect x="394.79999999999995" y="154" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        
+        <text x="404.79999999999995" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">12</text>
       </g>
       <g>
-        <rect x="423.2" y="263" width="20" height="63" rx="3" fill="url(#act-xxr-v)">
-          <animate attributeName="height" from="0" to="63" dur="0.78s" fill="freeze" />
-          <animate attributeName="y" from="326" to="263" dur="0.78s" fill="freeze" />
+        <rect x="423.2" y="211" width="20" height="115" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="115" dur="0.78s" fill="freeze" />
+          <animate attributeName="y" from="326" to="211" dur="0.78s" fill="freeze" />
         </rect>
-        <rect x="423.2" y="258" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
-        
-        
-      </g>
-      <g>
-        <rect x="451.59999999999997" y="323" width="20" height="3" rx="3" fill="url(#act-xxr-v)">
-          <animate attributeName="height" from="0" to="3" dur="0.80s" fill="freeze" />
-          <animate attributeName="y" from="326" to="323" dur="0.80s" fill="freeze" />
-        </rect>
-        <rect x="451.59999999999997" y="318" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        <rect x="423.2" y="206" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
         
         
       </g>
       <g>
-        <rect x="480" y="305" width="20" height="21" rx="3" fill="url(#act-xxr-v)">
-          <animate attributeName="height" from="0" to="21" dur="0.82s" fill="freeze" />
-          <animate attributeName="y" from="326" to="305" dur="0.82s" fill="freeze" />
+        <rect x="451.59999999999997" y="194" width="20" height="132" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="132" dur="0.80s" fill="freeze" />
+          <animate attributeName="y" from="326" to="194" dur="0.80s" fill="freeze" />
         </rect>
-        <rect x="480" y="300" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        <rect x="451.59999999999997" y="189" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="480" y="199" width="20" height="127" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="127" dur="0.82s" fill="freeze" />
+          <animate attributeName="y" from="326" to="199" dur="0.82s" fill="freeze" />
+        </rect>
+        <rect x="480" y="194" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
         
         <text x="490" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">15</text>
       </g>
       <g>
-        <rect x="508.4" y="242" width="20" height="84" rx="3" fill="url(#act-xxr-v)">
-          <animate attributeName="height" from="0" to="84" dur="0.85s" fill="freeze" />
-          <animate attributeName="y" from="326" to="242" dur="0.85s" fill="freeze" />
+        <rect x="508.4" y="153" width="20" height="173" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="173" dur="0.85s" fill="freeze" />
+          <animate attributeName="y" from="326" to="153" dur="0.85s" fill="freeze" />
         </rect>
-        <rect x="508.4" y="237" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        <rect x="508.4" y="148" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
         
         
       </g>
       <g>
-        <rect x="536.8" y="323" width="20" height="3" rx="3" fill="url(#act-xxr-v)">
-          <animate attributeName="height" from="0" to="3" dur="0.88s" fill="freeze" />
-          <animate attributeName="y" from="326" to="323" dur="0.88s" fill="freeze" />
+        <rect x="536.8" y="263" width="20" height="63" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="63" dur="0.88s" fill="freeze" />
+          <animate attributeName="y" from="326" to="263" dur="0.88s" fill="freeze" />
         </rect>
-        <rect x="536.8" y="318" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        <rect x="536.8" y="258" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
         
         
       </g>
       <g>
-        <rect x="565.2" y="305" width="20" height="21" rx="3" fill="url(#act-xxr-v)">
-          <animate attributeName="height" from="0" to="21" dur="0.90s" fill="freeze" />
-          <animate attributeName="y" from="326" to="305" dur="0.90s" fill="freeze" />
+        <rect x="565.2" y="211" width="20" height="115" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="115" dur="0.90s" fill="freeze" />
+          <animate attributeName="y" from="326" to="211" dur="0.90s" fill="freeze" />
         </rect>
-        <rect x="565.2" y="300" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        <rect x="565.2" y="206" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
         
         <text x="575.2" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">18</text>
       </g>
       <g>
-        <rect x="593.6" y="284" width="20" height="42" rx="3" fill="url(#act-xxr-v)">
-          <animate attributeName="height" from="0" to="42" dur="0.93s" fill="freeze" />
-          <animate attributeName="y" from="326" to="284" dur="0.93s" fill="freeze" />
+        <rect x="593.6" y="240" width="20" height="86" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="86" dur="0.93s" fill="freeze" />
+          <animate attributeName="y" from="326" to="240" dur="0.93s" fill="freeze" />
         </rect>
-        <rect x="593.6" y="279" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        <rect x="593.6" y="235" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
         
         
       </g>
       <g>
-        <rect x="622" y="305" width="20" height="21" rx="3" fill="url(#act-xxr-v)">
-          <animate attributeName="height" from="0" to="21" dur="0.95s" fill="freeze" />
-          <animate attributeName="y" from="326" to="305" dur="0.95s" fill="freeze" />
+        <rect x="622" y="291" width="20" height="35" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="35" dur="0.95s" fill="freeze" />
+          <animate attributeName="y" from="326" to="291" dur="0.95s" fill="freeze" />
         </rect>
-        <rect x="622" y="300" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        <rect x="622" y="286" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
         
         
       </g>
       <g>
-        <rect x="650.4" y="220" width="20" height="106" rx="3" fill="url(#act-xxr-v)">
-          <animate attributeName="height" from="0" to="106" dur="0.98s" fill="freeze" />
-          <animate attributeName="y" from="326" to="220" dur="0.98s" fill="freeze" />
+        <rect x="650.4" y="268" width="20" height="58" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="58" dur="0.98s" fill="freeze" />
+          <animate attributeName="y" from="326" to="268" dur="0.98s" fill="freeze" />
         </rect>
-        <rect x="650.4" y="215" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        <rect x="650.4" y="263" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
         
         <text x="660.4" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">21</text>
       </g>
       <g>
-        <rect x="678.8" y="305" width="20" height="21" rx="3" fill="url(#act-xxr-v)">
-          <animate attributeName="height" from="0" to="21" dur="1.00s" fill="freeze" />
-          <animate attributeName="y" from="326" to="305" dur="1.00s" fill="freeze" />
+        <rect x="678.8" y="297" width="20" height="29" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="29" dur="1.00s" fill="freeze" />
+          <animate attributeName="y" from="326" to="297" dur="1.00s" fill="freeze" />
         </rect>
-        <rect x="678.8" y="300" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        <rect x="678.8" y="292" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
         
         
       </g>
       <g>
-        <rect x="707.1999999999999" y="323" width="20" height="3" rx="3" fill="url(#act-xxr-v)">
-          <animate attributeName="height" from="0" to="3" dur="1.03s" fill="freeze" />
-          <animate attributeName="y" from="326" to="323" dur="1.03s" fill="freeze" />
+        <rect x="707.1999999999999" y="251" width="20" height="75" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="75" dur="1.03s" fill="freeze" />
+          <animate attributeName="y" from="326" to="251" dur="1.03s" fill="freeze" />
         </rect>
-        <rect x="707.1999999999999" y="318" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        <rect x="707.1999999999999" y="246" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
         
         
       </g>
@@ -387,10 +387,10 @@
       <g>
         <text x="794" y="179" class="mono" font-size="11.5" font-weight="600" fill="#68799E">TUE</text>
         <rect x="836" y="168" width="248" height="13" rx="3.5" fill="#131B33" />
-        <rect x="836" y="168" width="118" height="13" rx="3.5" fill="url(#act-xxl)">
-                 <animate attributeName="width" from="0" to="118" dur="0.67s" fill="freeze" />
+        <rect x="836" y="168" width="123" height="13" rx="3.5" fill="url(#act-xxl)">
+                 <animate attributeName="width" from="0" to="123" dur="0.67s" fill="freeze" />
                </rect>
-        <text x="1152" y="179" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#C5D2EE">53</text>
+        <text x="1152" y="179" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#C5D2EE">55</text>
       </g>
       <g>
         <text x="794" y="207" class="mono" font-size="11.5" font-weight="600" fill="#68799E">WED</text>
