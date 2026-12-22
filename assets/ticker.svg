@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="54" viewBox="0 0 1200 54" role="img" aria-label="Status ticker">
+  <defs>
+    <linearGradient id="tk-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#140D09" />
+      <stop offset="50%" stop-color="#0B1124" />
+      <stop offset="100%" stop-color="#081520" />
+    </linearGradient>
+    <linearGradient id="tk-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF8A00" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#FF2A4B" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.85" />
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', monospace; }
+    @keyframes cycle1 {
+      0%, 28% { opacity: 1; transform: translateY(0); }
+      33%, 96% { opacity: 0; transform: translateY(-6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes cycle2 {
+      0%, 30% { opacity: 0; transform: translateY(6px); }
+      34%, 61% { opacity: 1; transform: translateY(0); }
+      66%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes cycle3 {
+      0%, 63% { opacity: 0; transform: translateY(6px); }
+      67%, 95% { opacity: 1; transform: translateY(0); }
+      100% { opacity: 0; transform: translateY(-6px); }
+    }
+    .msg1 { animation: cycle1 12s ease-in-out infinite; }
+    .msg2 { animation: cycle2 12s ease-in-out infinite; }
+    .msg3 { animation: cycle3 12s ease-in-out infinite; }
+    @keyframes eq-pulse {
+      0%, 100% { transform: scaleY(0.45); }
+      50% { transform: scaleY(1); }
+    }
+    .eq-bar { animation: eq-pulse 1.2s ease-in-out infinite; }
+  </style>
+
+  <rect x="1.5" y="1.5" width="1197" height="51" rx="11" fill="url(#tk-bg)" stroke="url(#tk-stroke)" stroke-width="1.5" />
+
+  <rect x="18" y="15" width="38" height="24" rx="5" fill="#FF8A00" fill-opacity="0.18" stroke="#FF8A00" stroke-width="1" />
+  <text x="37" y="31" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#FFD055">XX-R</text>
+  <rect x="66" y="26" width="4.5" height="10" rx="1.5" fill="#FF8A00" class="eq-bar" style="transform-origin: 66px 36px; animation-duration: 1.10s; animation-delay: 0.00s;" /><rect x="74" y="18" width="4.5" height="18" rx="1.5" fill="#FF8A00" class="eq-bar" style="transform-origin: 74px 36px; animation-duration: 1.28s; animation-delay: 0.12s;" /><rect x="82" y="22" width="4.5" height="14" rx="1.5" fill="#FF8A00" class="eq-bar" style="transform-origin: 82px 36px; animation-duration: 1.46s; animation-delay: 0.24s;" /><rect x="90" y="14" width="4.5" height="22" rx="1.5" fill="#FF8A00" class="eq-bar" style="transform-origin: 90px 36px; animation-duration: 1.64s; animation-delay: 0.36s;" /><rect x="98" y="24" width="4.5" height="12" rx="1.5" fill="#FF8A00" class="eq-bar" style="transform-origin: 98px 36px; animation-duration: 1.82s; animation-delay: 0.48s;" />
+
+  <rect x="1094" y="24" width="4.5" height="12" rx="1.5" fill="#00E5FF" class="eq-bar" style="transform-origin: 1094px 36px; animation-duration: 1.15s; animation-delay: 0.00s;" /><rect x="1102" y="14" width="4.5" height="22" rx="1.5" fill="#00E5FF" class="eq-bar" style="transform-origin: 1102px 36px; animation-duration: 1.31s; animation-delay: 0.14s;" /><rect x="1110" y="22" width="4.5" height="14" rx="1.5" fill="#00E5FF" class="eq-bar" style="transform-origin: 1110px 36px; animation-duration: 1.47s; animation-delay: 0.28s;" /><rect x="1118" y="18" width="4.5" height="18" rx="1.5" fill="#00E5FF" class="eq-bar" style="transform-origin: 1118px 36px; animation-duration: 1.63s; animation-delay: 0.42s;" /><rect x="1126" y="26" width="4.5" height="10" rx="1.5" fill="#00E5FF" class="eq-bar" style="transform-origin: 1126px 36px; animation-duration: 1.79s; animation-delay: 0.56s;" />
+  <rect x="1144" y="15" width="38" height="24" rx="5" fill="#00E5FF" fill-opacity="0.18" stroke="#00E5FF" stroke-width="1" />
+  <text x="1163" y="31" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#80F4FF">XX-L</text>
+
+  <text x="600" y="32" text-anchor="middle" class="mono msg1" font-size="14" font-weight="600" fill="#80F4FF" letter-spacing="0.6">&gt; booting profile.sys ...</text>
+  <text x="600" y="32" text-anchor="middle" class="mono msg2" font-size="14" font-weight="600" fill="#FFD055" letter-spacing="0.6">&gt; 俺がお前でお前が俺で · NO CONTINUE CODING</text>
+  <text x="600" y="32" text-anchor="middle" class="mono msg3" font-size="14" font-weight="600" fill="#F2F6FF" letter-spacing="0.6">&gt; status: online ✦</text>
+</svg>

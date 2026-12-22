@@ -1,0 +1,436 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 0 1200 392" role="img" aria-label="ACTIVITY.LOG">
+  
+  <defs>
+    <linearGradient id="act-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070e" />
+      <stop offset="50%" stop-color="#0a0f1f" />
+      <stop offset="100%" stop-color="#070a15" />
+    </linearGradient>
+
+    <linearGradient id="act-dual" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF8A00" />
+      <stop offset="35%" stop-color="#FFD055" />
+      <stop offset="50%" stop-color="#F7FAFF" />
+      <stop offset="68%" stop-color="#80F4FF" />
+      <stop offset="100%" stop-color="#00E5FF" />
+    </linearGradient>
+
+    <linearGradient id="act-xxr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D95D00" />
+      <stop offset="55%" stop-color="#FF8A00" />
+      <stop offset="100%" stop-color="#FFD055" />
+    </linearGradient>
+
+    <linearGradient id="act-xxr-v" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#D95D00" />
+      <stop offset="60%" stop-color="#FF8A00" />
+      <stop offset="100%" stop-color="#FFD055" />
+    </linearGradient>
+
+    <linearGradient id="act-xxl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0092C8" />
+      <stop offset="55%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#80F4FF" />
+    </linearGradient>
+
+    <linearGradient id="act-xxl-v" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#0092C8" />
+      <stop offset="60%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#80F4FF" />
+    </linearGradient>
+
+    <linearGradient id="act-scarf-v" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#B81430" />
+      <stop offset="60%" stop-color="#FF2A4B" />
+      <stop offset="100%" stop-color="#FF7A90" />
+    </linearGradient>
+
+    <radialGradient id="act-halo-l" cx="10%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#FF8A00" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#FF8A00" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="act-halo-r" cx="90%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="act-scan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FF8A00" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="act-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#7A93C9" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+
+    <filter id="act-glow-r" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.2" flood-color="#FF8A00" flood-opacity="0.45" />
+    </filter>
+
+    <filter id="act-glow-l" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.2" flood-color="#00E5FF" flood-opacity="0.45" />
+    </filter>
+
+    <filter id="act-glow-s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#FF2A4B" flood-opacity="0.5" />
+    </filter>
+  </defs>
+  <defs>
+    <clipPath id="act-frame-clip">
+      <rect x="0.5" y="0.5" width="1199" height="391" rx="14" />
+    </clipPath>
+    
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', monospace; }
+    .disp { font-family: 'JetBrains Mono', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    @keyframes act-blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.25; }
+    }
+    @keyframes act-fadein {
+      0% { opacity: 0; transform: translateY(6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .live-dot { animation: act-blink 1.8s ease-in-out infinite; }
+    
+  </style>
+
+  <g clip-path="url(#act-frame-clip)">
+    <rect width="1200" height="392" fill="url(#act-bg)" />
+    <rect width="1200" height="392" fill="url(#act-halo-l)" />
+    <rect width="1200" height="392" fill="url(#act-halo-r)" />
+    <rect width="1200" height="392" fill="url(#act-grid)" />
+
+    <rect x="0" y="0" width="600" height="2" fill="url(#act-xxr)" opacity="0.85" />
+    <rect x="600" y="0" width="600" height="2" fill="url(#act-xxl)" opacity="0.85" />
+
+    <!-- Dual-polarity HUD corners (Left: Amber, Right: Cyan — lightweight halo strokes, zero filter overhead) -->
+    <g fill="none" stroke-linecap="square">
+      <path d="M 14 34 L 14 14 L 34 14" stroke="#FF8A00" stroke-width="5" stroke-opacity="0.2" />
+      <path d="M 14 34 L 14 14 L 34 14" stroke="#FF8A00" stroke-width="2.2" />
+      <path d="M 14 358 L 14 378 L 34 378" stroke="#FF8A00" stroke-width="5" stroke-opacity="0.2" />
+      <path d="M 14 358 L 14 378 L 34 378" stroke="#FF8A00" stroke-width="2.2" />
+      <path d="M 1186 34 L 1186 14 L 1166 14" stroke="#00E5FF" stroke-width="5" stroke-opacity="0.2" />
+      <path d="M 1186 34 L 1186 14 L 1166 14" stroke="#00E5FF" stroke-width="2.2" />
+      <path d="M 1186 358 L 1186 378 L 1166 378" stroke="#00E5FF" stroke-width="5" stroke-opacity="0.2" />
+      <path d="M 1186 358 L 1186 378 L 1166 378" stroke="#00E5FF" stroke-width="2.2" />
+    </g>
+
+    
+    <g>
+      <rect x="30" y="24" width="6" height="14" rx="1.5" fill="#FF8A00" />
+      <rect x="39" y="24" width="6" height="14" rx="1.5" fill="#00E5FF" />
+      <text x="56" y="35.5" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF" letter-spacing="2.2">ACTIVITY.LOG</text>
+      <text x="188.2" y="35.5" class="mono" font-size="11.5" fill="#68799E" letter-spacing="1.2">// WHEN I SHIP CODE</text>
+      <text x="1038" y="35" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', monospace" font-size="9.5" font-weight="700" fill="#68799E" letter-spacing="1">HP</text><rect x="1046" y="26" width="6.5" height="10" rx="1.5" fill="#39FF88" fill-opacity="0.9" /><rect x="1055" y="26" width="6.5" height="10" rx="1.5" fill="#39FF88" fill-opacity="0.9" /><rect x="1064" y="26" width="6.5" height="10" rx="1.5" fill="#00E5FF" fill-opacity="0.9" /><rect x="1073" y="26" width="6.5" height="10" rx="1.5" fill="#00E5FF" fill-opacity="0.9" /><rect x="1082" y="26" width="6.5" height="10" rx="1.5" fill="#FF8A00" fill-opacity="0.9" /><rect x="1091" y="26" width="6.5" height="10" rx="1.5" fill="#FF2A4B" fill-opacity="0.9" />
+      <circle cx="1120" cy="31" r="4" fill="#39FF88" class="live-dot" />
+      <text x="1164" y="35" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#C5D2EE" letter-spacing="1.5">LIVE</text>
+      <line x1="28" y1="48" x2="1172" y2="48" stroke="#1c2645" stroke-width="1" />
+    </g>
+
+    
+    <rect x="28" y="62" width="726" height="304" rx="10" fill="#0d1224" stroke="#1c2645" stroke-width="1.1" />
+    <text x="48" y="90" class="mono" font-size="11.5" font-weight="700" fill="#C5D2EE" letter-spacing="1.4">COMMITS BY HOUR <tspan fill="#68799E" font-weight="500">(Asia/Kuala_Lumpur · 47 commits)</tspan></text>
+
+    <rect x="608" y="75" width="128" height="22" rx="4" fill="#FF2A4B" fill-opacity="0.18" stroke="#FF2A4B" stroke-width="1" />
+    <text x="672" y="89.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#FF8599" letter-spacing="1.2">PEAK 12:00</text>
+
+    <line x1="48" y1="326" x2="731.5999999999999" y2="326" stroke="#1c2645" stroke-dasharray="" stroke-width="1" /><line x1="48" y1="278.5" x2="731.5999999999999" y2="278.5" stroke="#1c2645" stroke-dasharray="3 5" stroke-width="1" /><line x1="48" y1="231" x2="731.5999999999999" y2="231" stroke="#1c2645" stroke-dasharray="3 5" stroke-width="1" /><line x1="48" y1="183.5" x2="731.5999999999999" y2="183.5" stroke="#1c2645" stroke-dasharray="3 5" stroke-width="1" /><line x1="48" y1="136" x2="731.5999999999999" y2="136" stroke="#1c2645" stroke-dasharray="3 5" stroke-width="1" />
+    
+      <g>
+        <rect x="54" y="220" width="20" height="106" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="106" dur="0.45s" fill="freeze" />
+          <animate attributeName="y" from="326" to="220" dur="0.45s" fill="freeze" />
+        </rect>
+        <rect x="54" y="215" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        
+        <text x="64" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">00</text>
+      </g>
+      <g>
+        <rect x="82.4" y="220" width="20" height="106" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="106" dur="0.48s" fill="freeze" />
+          <animate attributeName="y" from="326" to="220" dur="0.48s" fill="freeze" />
+        </rect>
+        <rect x="82.4" y="215" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="110.8" y="305" width="20" height="21" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="21" dur="0.50s" fill="freeze" />
+          <animate attributeName="y" from="326" to="305" dur="0.50s" fill="freeze" />
+        </rect>
+        <rect x="110.8" y="300" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="139.2" y="323" width="20" height="3" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="3" dur="0.53s" fill="freeze" />
+          <animate attributeName="y" from="326" to="323" dur="0.53s" fill="freeze" />
+        </rect>
+        <rect x="139.2" y="318" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        
+        <text x="149.2" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">03</text>
+      </g>
+      <g>
+        <rect x="167.6" y="323" width="20" height="3" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="3" dur="0.55s" fill="freeze" />
+          <animate attributeName="y" from="326" to="323" dur="0.55s" fill="freeze" />
+        </rect>
+        <rect x="167.6" y="318" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="196" y="323" width="20" height="3" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="3" dur="0.57s" fill="freeze" />
+          <animate attributeName="y" from="326" to="323" dur="0.57s" fill="freeze" />
+        </rect>
+        <rect x="196" y="318" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="224.39999999999998" y="323" width="20" height="3" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="3" dur="0.60s" fill="freeze" />
+          <animate attributeName="y" from="326" to="323" dur="0.60s" fill="freeze" />
+        </rect>
+        <rect x="224.39999999999998" y="318" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        
+        <text x="234.39999999999998" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">06</text>
+      </g>
+      <g>
+        <rect x="252.79999999999998" y="263" width="20" height="63" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="63" dur="0.63s" fill="freeze" />
+          <animate attributeName="y" from="326" to="263" dur="0.63s" fill="freeze" />
+        </rect>
+        <rect x="252.79999999999998" y="258" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="281.2" y="284" width="20" height="42" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="42" dur="0.65s" fill="freeze" />
+          <animate attributeName="y" from="326" to="284" dur="0.65s" fill="freeze" />
+        </rect>
+        <rect x="281.2" y="279" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="309.6" y="284" width="20" height="42" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="42" dur="0.68s" fill="freeze" />
+          <animate attributeName="y" from="326" to="284" dur="0.68s" fill="freeze" />
+        </rect>
+        <rect x="309.6" y="279" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        
+        <text x="319.6" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">09</text>
+      </g>
+      <g>
+        <rect x="338" y="284" width="20" height="42" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="42" dur="0.70s" fill="freeze" />
+          <animate attributeName="y" from="326" to="284" dur="0.70s" fill="freeze" />
+        </rect>
+        <rect x="338" y="279" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="366.4" y="323" width="20" height="3" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="3" dur="0.73s" fill="freeze" />
+          <animate attributeName="y" from="326" to="323" dur="0.73s" fill="freeze" />
+        </rect>
+        <rect x="366.4" y="318" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="394.79999999999995" y="136" width="20" height="190" rx="3" fill="url(#act-scarf-v)" filter="url(#act-glow-s)">
+          <animate attributeName="height" from="0" to="190" dur="0.75s" fill="freeze" />
+          <animate attributeName="y" from="326" to="136" dur="0.75s" fill="freeze" />
+        </rect>
+        <rect x="394.79999999999995" y="131" width="20" height="2.4" rx="1" fill="#FF7A90" opacity="0.9" />
+        <rect x="385.79999999999995" y="112" width="38" height="15" rx="3.5" fill="#05070e" stroke="#FF2A4B" stroke-width="0.9" />
+           <text x="404.79999999999995" y="123" text-anchor="middle" class="mono" font-size="9.5" font-weight="800" fill="#FF8599">9</text>
+        <text x="404.79999999999995" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#FF8599">12</text>
+      </g>
+      <g>
+        <rect x="423.2" y="263" width="20" height="63" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="63" dur="0.78s" fill="freeze" />
+          <animate attributeName="y" from="326" to="263" dur="0.78s" fill="freeze" />
+        </rect>
+        <rect x="423.2" y="258" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="451.59999999999997" y="323" width="20" height="3" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="3" dur="0.80s" fill="freeze" />
+          <animate attributeName="y" from="326" to="323" dur="0.80s" fill="freeze" />
+        </rect>
+        <rect x="451.59999999999997" y="318" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="480" y="305" width="20" height="21" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="21" dur="0.82s" fill="freeze" />
+          <animate attributeName="y" from="326" to="305" dur="0.82s" fill="freeze" />
+        </rect>
+        <rect x="480" y="300" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        
+        <text x="490" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">15</text>
+      </g>
+      <g>
+        <rect x="508.4" y="242" width="20" height="84" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="84" dur="0.85s" fill="freeze" />
+          <animate attributeName="y" from="326" to="242" dur="0.85s" fill="freeze" />
+        </rect>
+        <rect x="508.4" y="237" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="536.8" y="323" width="20" height="3" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="3" dur="0.88s" fill="freeze" />
+          <animate attributeName="y" from="326" to="323" dur="0.88s" fill="freeze" />
+        </rect>
+        <rect x="536.8" y="318" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="565.2" y="305" width="20" height="21" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="21" dur="0.90s" fill="freeze" />
+          <animate attributeName="y" from="326" to="305" dur="0.90s" fill="freeze" />
+        </rect>
+        <rect x="565.2" y="300" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        
+        <text x="575.2" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">18</text>
+      </g>
+      <g>
+        <rect x="593.6" y="284" width="20" height="42" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="42" dur="0.93s" fill="freeze" />
+          <animate attributeName="y" from="326" to="284" dur="0.93s" fill="freeze" />
+        </rect>
+        <rect x="593.6" y="279" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="622" y="305" width="20" height="21" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="21" dur="0.95s" fill="freeze" />
+          <animate attributeName="y" from="326" to="305" dur="0.95s" fill="freeze" />
+        </rect>
+        <rect x="622" y="300" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="650.4" y="220" width="20" height="106" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="106" dur="0.98s" fill="freeze" />
+          <animate attributeName="y" from="326" to="220" dur="0.98s" fill="freeze" />
+        </rect>
+        <rect x="650.4" y="215" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        
+        <text x="660.4" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">21</text>
+      </g>
+      <g>
+        <rect x="678.8" y="305" width="20" height="21" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="21" dur="1.00s" fill="freeze" />
+          <animate attributeName="y" from="326" to="305" dur="1.00s" fill="freeze" />
+        </rect>
+        <rect x="678.8" y="300" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        
+        
+      </g>
+      <g>
+        <rect x="707.1999999999999" y="323" width="20" height="3" rx="3" fill="url(#act-xxr-v)">
+          <animate attributeName="height" from="0" to="3" dur="1.03s" fill="freeze" />
+          <animate attributeName="y" from="326" to="323" dur="1.03s" fill="freeze" />
+        </rect>
+        <rect x="707.1999999999999" y="318" width="20" height="2.4" rx="1" fill="#FFD055" opacity="0.9" />
+        
+        
+      </g>
+    <line x1="52" y1="316" x2="735.5999999999999" y2="316" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="306" x2="735.5999999999999" y2="306" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="296" x2="735.5999999999999" y2="296" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="286" x2="735.5999999999999" y2="286" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="276" x2="735.5999999999999" y2="276" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="266" x2="735.5999999999999" y2="266" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="256" x2="735.5999999999999" y2="256" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="246" x2="735.5999999999999" y2="246" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="236" x2="735.5999999999999" y2="236" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="226" x2="735.5999999999999" y2="226" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="216" x2="735.5999999999999" y2="216" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="206" x2="735.5999999999999" y2="206" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="196" x2="735.5999999999999" y2="196" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="186" x2="735.5999999999999" y2="186" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="176" x2="735.5999999999999" y2="176" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="166" x2="735.5999999999999" y2="166" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="156" x2="735.5999999999999" y2="156" stroke="#0d1224" stroke-width="1.5" opacity="0.65" /><line x1="52" y1="146" x2="735.5999999999999" y2="146" stroke="#0d1224" stroke-width="1.5" opacity="0.65" />
+
+    <rect x="54" y="351" width="10" height="4" rx="1" fill="#00E5FF" />
+    <text x="70" y="356" class="mono" font-size="9.5" fill="#68799E">00–11</text>
+    <rect x="122" y="351" width="10" height="4" rx="1" fill="#FF8A00" />
+    <text x="138" y="356" class="mono" font-size="9.5" fill="#68799E">12–23</text>
+
+    <rect x="772" y="62" width="400" height="304" rx="10" fill="#0d1224" stroke="#1c2645" stroke-width="1.1" />
+    <text x="794" y="90" class="mono" font-size="11.5" font-weight="700" fill="#C5D2EE" letter-spacing="1.4">CONTRIBUTIONS BY WEEKDAY</text>
+
+    
+      <g>
+        <text x="794" y="123" class="mono" font-size="11.5" font-weight="600" fill="#68799E">SUN</text>
+        <rect x="836" y="112" width="248" height="13" rx="3.5" fill="#131B33" />
+        <rect x="836" y="112" width="85" height="13" rx="3.5" fill="url(#act-xxl)">
+                 <animate attributeName="width" from="0" to="85" dur="0.55s" fill="freeze" />
+               </rect>
+        <text x="1152" y="123" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#C5D2EE">38</text>
+      </g>
+      <g>
+        <text x="794" y="151" class="mono" font-size="11.5" font-weight="600" fill="#68799E">MON</text>
+        <rect x="836" y="140" width="248" height="13" rx="3.5" fill="#131B33" />
+        <rect x="836" y="140" width="109" height="13" rx="3.5" fill="url(#act-xxr)">
+                 <animate attributeName="width" from="0" to="109" dur="0.61s" fill="freeze" />
+               </rect>
+        <text x="1152" y="151" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#C5D2EE">49</text>
+      </g>
+      <g>
+        <text x="794" y="179" class="mono" font-size="11.5" font-weight="600" fill="#68799E">TUE</text>
+        <rect x="836" y="168" width="248" height="13" rx="3.5" fill="#131B33" />
+        <rect x="836" y="168" width="118" height="13" rx="3.5" fill="url(#act-xxl)">
+                 <animate attributeName="width" from="0" to="118" dur="0.67s" fill="freeze" />
+               </rect>
+        <text x="1152" y="179" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#C5D2EE">53</text>
+      </g>
+      <g>
+        <text x="794" y="207" class="mono" font-size="11.5" font-weight="600" fill="#68799E">WED</text>
+        <rect x="836" y="196" width="248" height="13" rx="3.5" fill="#131B33" />
+        <rect x="836" y="196" width="125" height="13" rx="3.5" fill="url(#act-xxr)">
+                 <animate attributeName="width" from="0" to="125" dur="0.73s" fill="freeze" />
+               </rect>
+        <text x="1152" y="207" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#C5D2EE">56</text>
+      </g>
+      <g>
+        <text x="794" y="235" class="mono" font-size="11.5" font-weight="800" fill="#FF7A90">THU</text>
+        <rect x="836" y="224" width="248" height="13" rx="3.5" fill="#131B33" />
+        <rect x="836" y="224" width="248" height="13" rx="3.5" fill="url(#act-scarf-v)" filter="url(#act-glow-s)">
+                 <animate attributeName="width" from="0" to="248" dur="0.79s" fill="freeze" />
+               </rect>
+        <text x="1152" y="235" text-anchor="end" class="mono" font-size="11.5" font-weight="800" fill="#F2F6FF">111</text>
+      </g>
+      <g>
+        <text x="794" y="263" class="mono" font-size="11.5" font-weight="600" fill="#68799E">FRI</text>
+        <rect x="836" y="252" width="248" height="13" rx="3.5" fill="#131B33" />
+        <rect x="836" y="252" width="109" height="13" rx="3.5" fill="url(#act-xxr)">
+                 <animate attributeName="width" from="0" to="109" dur="0.85s" fill="freeze" />
+               </rect>
+        <text x="1152" y="263" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#C5D2EE">49</text>
+      </g>
+      <g>
+        <text x="794" y="291" class="mono" font-size="11.5" font-weight="600" fill="#68799E">SAT</text>
+        <rect x="836" y="280" width="248" height="13" rx="3.5" fill="#131B33" />
+        <rect x="836" y="280" width="49" height="13" rx="3.5" fill="url(#act-xxl)">
+                 <animate attributeName="width" from="0" to="49" dur="0.91s" fill="freeze" />
+               </rect>
+        <text x="1152" y="291" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#C5D2EE">22</text>
+      </g>
+
+    <line x1="792" y1="316" x2="1152" y2="316" stroke="#1c2645" stroke-width="1" />
+    <text x="794" y="344" class="mono" font-size="11" font-weight="700" fill="#68799E" letter-spacing="1.4">CHRONOTYPE ▸</text>
+    <rect x="998" y="328" width="154" height="24" rx="5" fill="#00E5FF" fill-opacity="0.15" stroke="#00E5FF" stroke-width="1.1" />
+    <text x="1075" y="344" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#00E5FF" letter-spacing="1.4">DAY RUNNER</text>
+  
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="390.5" rx="14" fill="none" stroke="#1c2645" stroke-width="1.2" />
+</svg>

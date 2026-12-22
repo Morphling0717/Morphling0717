@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="242" viewBox="0 0 1200 242" role="img" aria-label="STACK.SCAN">
+  
+  <defs>
+    <linearGradient id="lang-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070e" />
+      <stop offset="50%" stop-color="#0a0f1f" />
+      <stop offset="100%" stop-color="#070a15" />
+    </linearGradient>
+
+    <linearGradient id="lang-dual" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF8A00" />
+      <stop offset="35%" stop-color="#FFD055" />
+      <stop offset="50%" stop-color="#F7FAFF" />
+      <stop offset="68%" stop-color="#80F4FF" />
+      <stop offset="100%" stop-color="#00E5FF" />
+    </linearGradient>
+
+    <linearGradient id="lang-xxr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D95D00" />
+      <stop offset="55%" stop-color="#FF8A00" />
+      <stop offset="100%" stop-color="#FFD055" />
+    </linearGradient>
+
+    <linearGradient id="lang-xxr-v" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#D95D00" />
+      <stop offset="60%" stop-color="#FF8A00" />
+      <stop offset="100%" stop-color="#FFD055" />
+    </linearGradient>
+
+    <linearGradient id="lang-xxl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0092C8" />
+      <stop offset="55%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#80F4FF" />
+    </linearGradient>
+
+    <linearGradient id="lang-xxl-v" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#0092C8" />
+      <stop offset="60%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#80F4FF" />
+    </linearGradient>
+
+    <linearGradient id="lang-scarf-v" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#B81430" />
+      <stop offset="60%" stop-color="#FF2A4B" />
+      <stop offset="100%" stop-color="#FF7A90" />
+    </linearGradient>
+
+    <radialGradient id="lang-halo-l" cx="10%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#FF8A00" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#FF8A00" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="lang-halo-r" cx="90%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="lang-scan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FF8A00" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="lang-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#7A93C9" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+
+    <filter id="lang-glow-r" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.2" flood-color="#FF8A00" flood-opacity="0.45" />
+    </filter>
+
+    <filter id="lang-glow-l" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.2" flood-color="#00E5FF" flood-opacity="0.45" />
+    </filter>
+
+    <filter id="lang-glow-s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#FF2A4B" flood-opacity="0.5" />
+    </filter>
+  </defs>
+  <defs>
+    <clipPath id="lang-frame-clip">
+      <rect x="0.5" y="0.5" width="1199" height="241" rx="14" />
+    </clipPath>
+    
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', monospace; }
+    .disp { font-family: 'JetBrains Mono', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    @keyframes lang-blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.25; }
+    }
+    @keyframes lang-fadein {
+      0% { opacity: 0; transform: translateY(6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .live-dot { animation: lang-blink 1.8s ease-in-out infinite; }
+    
+  </style>
+
+  <g clip-path="url(#lang-frame-clip)">
+    <rect width="1200" height="242" fill="url(#lang-bg)" />
+    <rect width="1200" height="242" fill="url(#lang-halo-l)" />
+    <rect width="1200" height="242" fill="url(#lang-halo-r)" />
+    <rect width="1200" height="242" fill="url(#lang-grid)" />
+
+    <rect x="0" y="0" width="600" height="2" fill="url(#lang-xxr)" opacity="0.85" />
+    <rect x="600" y="0" width="600" height="2" fill="url(#lang-xxl)" opacity="0.85" />
+
+    <!-- Dual-polarity HUD corners (Left: Amber, Right: Cyan — lightweight halo strokes, zero filter overhead) -->
+    <g fill="none" stroke-linecap="square">
+      <path d="M 14 34 L 14 14 L 34 14" stroke="#FF8A00" stroke-width="5" stroke-opacity="0.2" />
+      <path d="M 14 34 L 14 14 L 34 14" stroke="#FF8A00" stroke-width="2.2" />
+      <path d="M 14 208 L 14 228 L 34 228" stroke="#FF8A00" stroke-width="5" stroke-opacity="0.2" />
+      <path d="M 14 208 L 14 228 L 34 228" stroke="#FF8A00" stroke-width="2.2" />
+      <path d="M 1186 34 L 1186 14 L 1166 14" stroke="#00E5FF" stroke-width="5" stroke-opacity="0.2" />
+      <path d="M 1186 34 L 1186 14 L 1166 14" stroke="#00E5FF" stroke-width="2.2" />
+      <path d="M 1186 208 L 1186 228 L 1166 228" stroke="#00E5FF" stroke-width="5" stroke-opacity="0.2" />
+      <path d="M 1186 208 L 1186 228 L 1166 228" stroke="#00E5FF" stroke-width="2.2" />
+    </g>
+
+    
+    <g>
+      <rect x="30" y="24" width="6" height="14" rx="1.5" fill="#FF8A00" />
+      <rect x="39" y="24" width="6" height="14" rx="1.5" fill="#00E5FF" />
+      <text x="56" y="35.5" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF" letter-spacing="2.2">STACK.SCAN</text>
+      <text x="169" y="35.5" class="mono" font-size="11.5" fill="#68799E" letter-spacing="1.2">// LANGUAGES ACROSS PUBLIC REPOSITORIES</text>
+      <text x="1038" y="35" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', monospace" font-size="9.5" font-weight="700" fill="#68799E" letter-spacing="1">HP</text><rect x="1046" y="26" width="6.5" height="10" rx="1.5" fill="#39FF88" fill-opacity="0.9" /><rect x="1055" y="26" width="6.5" height="10" rx="1.5" fill="#39FF88" fill-opacity="0.9" /><rect x="1064" y="26" width="6.5" height="10" rx="1.5" fill="#00E5FF" fill-opacity="0.9" /><rect x="1073" y="26" width="6.5" height="10" rx="1.5" fill="#00E5FF" fill-opacity="0.9" /><rect x="1082" y="26" width="6.5" height="10" rx="1.5" fill="#FF8A00" fill-opacity="0.9" /><rect x="1091" y="26" width="6.5" height="10" rx="1.5" fill="#FF2A4B" fill-opacity="0.9" />
+      <circle cx="1120" cy="31" r="4" fill="#39FF88" class="live-dot" />
+      <text x="1164" y="35" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#C5D2EE" letter-spacing="1.5">LIVE</text>
+      <line x1="28" y1="48" x2="1172" y2="48" stroke="#1c2645" stroke-width="1" />
+    </g>
+
+    
+    <clipPath id="lang-bar-clip">
+      <rect x="28" y="70" width="1144" height="20" rx="6" />
+    </clipPath>
+    <rect x="28" y="70" width="1144" height="20" rx="6" fill="#12182E" />
+    <g clip-path="url(#lang-bar-clip)">
+      <rect x="28" y="70" width="621" height="20" fill="#3178C6" /><rect x="651" y="70" width="241" height="20" fill="#FF7043" /><rect x="894" y="70" width="104" height="20" fill="#F7DF1E" /><rect x="1000" y="70" width="71" height="20" fill="#FF6B35" /><rect x="1073" y="70" width="35" height="20" fill="#38BDF8" /><rect x="1110" y="70" width="32" height="20" fill="#A855F7" /><rect x="1144" y="70" width="10" height="20" fill="#F34B7D" /><rect x="1156" y="70" width="3" height="20" fill="#3776AB" /><rect x="1161" y="70" width="11" height="20" fill="#22C55E" />
+    </g>
+    <rect x="28" y="70" width="1144" height="20" rx="6" fill="none" stroke="#2a3963" stroke-width="1" />
+
+    
+      <g>
+        <rect x="28" y="102" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
+        <circle cx="44" cy="116" r="5" fill="#3178C6" />
+        <text x="58" y="120" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">TypeScript</text>
+        <text x="388" y="120" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">54.5%</text>
+      </g>
+      <g>
+        <rect x="413" y="102" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
+        <circle cx="429" cy="116" r="5" fill="#FF7043" />
+        <text x="443" y="120" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">Rust</text>
+        <text x="773" y="120" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">21.3%</text>
+      </g>
+      <g>
+        <rect x="798" y="102" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
+        <circle cx="814" cy="116" r="5" fill="#F7DF1E" />
+        <text x="828" y="120" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">JavaScript</text>
+        <text x="1158" y="120" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">9.3%</text>
+      </g>
+      <g>
+        <rect x="28" y="136" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
+        <circle cx="44" cy="150" r="5" fill="#FF6B35" />
+        <text x="58" y="154" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">HTML</text>
+        <text x="388" y="154" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">6.4%</text>
+      </g>
+      <g>
+        <rect x="413" y="136" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
+        <circle cx="429" cy="150" r="5" fill="#38BDF8" />
+        <text x="443" y="154" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">CSS</text>
+        <text x="773" y="154" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">3.2%</text>
+      </g>
+      <g>
+        <rect x="798" y="136" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
+        <circle cx="814" cy="150" r="5" fill="#A855F7" />
+        <text x="828" y="154" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">Kotlin</text>
+        <text x="1158" y="154" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">3.0%</text>
+      </g>
+      <g>
+        <rect x="28" y="170" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
+        <circle cx="44" cy="184" r="5" fill="#F34B7D" />
+        <text x="58" y="188" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">C++</text>
+        <text x="388" y="188" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">1.1%</text>
+      </g>
+      <g>
+        <rect x="413" y="170" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
+        <circle cx="429" cy="184" r="5" fill="#3776AB" />
+        <text x="443" y="188" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">Python</text>
+        <text x="773" y="188" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">0.4%</text>
+      </g>
+      <g>
+        <rect x="798" y="170" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
+        <circle cx="814" cy="184" r="5" fill="#22C55E" />
+        <text x="828" y="188" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">C#</text>
+        <text x="1158" y="188" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">0.4%</text>
+      </g>
+  
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="240.5" rx="14" fill="none" stroke="#1c2645" stroke-width="1.2" />
+</svg>
