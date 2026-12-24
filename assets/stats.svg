@@ -193,7 +193,7 @@
         <rect x="608" y="190" width="4" height="80" rx="2" fill="#38BDF8" />
         <path d="M 866 181 L 879 181 L 879 194" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.4" />
         <text x="628" y="208" class="mono" font-size="11" font-weight="700" fill="#68799E" letter-spacing="1.6">CURRENT STREAK</text>
-        <text x="628" y="246" class="mono" font-size="33" font-weight="800" fill="#F2F6FF">2d</text>
+        <text x="628" y="246" class="mono" font-size="33" font-weight="800" fill="#F2F6FF">0d</text>
         <text x="628" y="267" class="mono" font-size="11.5" fill="#38BDF8" opacity="0.9">longest 7 days</text>
       </g>
       <g class="sc-7">
