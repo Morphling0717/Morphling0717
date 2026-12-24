@@ -133,7 +133,7 @@
 
     
     <rect x="28" y="62" width="726" height="304" rx="10" fill="#0d1224" stroke="#1c2645" stroke-width="1.1" />
-    <text x="48" y="90" class="mono" font-size="11.5" font-weight="700" fill="#C5D2EE" letter-spacing="1.4">COMMITS BY HOUR <tspan fill="#68799E" font-weight="500">(Asia/Kuala_Lumpur · 356 commits)</tspan></text>
+    <text x="48" y="90" class="mono" font-size="11.5" font-weight="700" fill="#C5D2EE" letter-spacing="1.4">COMMITS BY HOUR <tspan fill="#68799E" font-weight="500">(Asia/Kuala_Lumpur · 358 commits)</tspan></text>
 
     <rect x="608" y="75" width="128" height="22" rx="4" fill="#FF2A4B" fill-opacity="0.18" stroke="#FF2A4B" stroke-width="1" />
     <text x="672" y="89.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#FF8599" letter-spacing="1.2">PEAK 00:00</text>
@@ -178,11 +178,11 @@
         <text x="149.2" y="346" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#68799E">03</text>
       </g>
       <g>
-        <rect x="167.6" y="297" width="20" height="29" rx="3" fill="url(#act-xxl-v)">
-          <animate attributeName="height" from="0" to="29" dur="0.55s" fill="freeze" />
-          <animate attributeName="y" from="326" to="297" dur="0.55s" fill="freeze" />
+        <rect x="167.6" y="286" width="20" height="40" rx="3" fill="url(#act-xxl-v)">
+          <animate attributeName="height" from="0" to="40" dur="0.55s" fill="freeze" />
+          <animate attributeName="y" from="326" to="286" dur="0.55s" fill="freeze" />
         </rect>
-        <rect x="167.6" y="292" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
+        <rect x="167.6" y="281" width="20" height="2.4" rx="1" fill="#80F4FF" opacity="0.9" />
         
         
       </g>

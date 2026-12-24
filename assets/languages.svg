@@ -137,7 +137,7 @@
     </clipPath>
     <rect x="28" y="70" width="1144" height="20" rx="6" fill="#12182E" />
     <g clip-path="url(#lang-bar-clip)">
-      <rect x="28" y="70" width="608" height="20" fill="#3178C6" /><rect x="638" y="70" width="263" height="20" fill="#FF7043" /><rect x="903" y="70" width="104" height="20" fill="#F7DF1E" /><rect x="1009" y="70" width="67" height="20" fill="#FF6B35" /><rect x="1078" y="70" width="33" height="20" fill="#38BDF8" /><rect x="1113" y="70" width="30" height="20" fill="#A855F7" /><rect x="1145" y="70" width="10" height="20" fill="#F34B7D" /><rect x="1157" y="70" width="3" height="20" fill="#3776AB" /><rect x="1162" y="70" width="10" height="20" fill="#22C55E" />
+      <rect x="28" y="70" width="615" height="20" fill="#3178C6" /><rect x="645" y="70" width="270" height="20" fill="#FF7043" /><rect x="917" y="70" width="93" height="20" fill="#F7DF1E" /><rect x="1012" y="70" width="59" height="20" fill="#FF6B35" /><rect x="1073" y="70" width="45" height="20" fill="#38BDF8" /><rect x="1120" y="70" width="27" height="20" fill="#A855F7" /><rect x="1149" y="70" width="8" height="20" fill="#F34B7D" /><rect x="1159" y="70" width="2" height="20" fill="#3776AB" /><rect x="1163" y="70" width="9" height="20" fill="#22C55E" />
     </g>
     <rect x="28" y="70" width="1144" height="20" rx="6" fill="none" stroke="#2a3963" stroke-width="1" />
 
@@ -146,43 +146,43 @@
         <rect x="28" y="102" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
         <circle cx="44" cy="116" r="5" fill="#3178C6" />
         <text x="58" y="120" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">TypeScript</text>
-        <text x="388" y="120" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">53.3%</text>
+        <text x="388" y="120" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">53.9%</text>
       </g>
       <g>
         <rect x="413" y="102" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
         <circle cx="429" cy="116" r="5" fill="#FF7043" />
         <text x="443" y="120" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">Rust</text>
-        <text x="773" y="120" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">23.2%</text>
+        <text x="773" y="120" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">23.8%</text>
       </g>
       <g>
         <rect x="798" y="102" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
         <circle cx="814" cy="116" r="5" fill="#F7DF1E" />
         <text x="828" y="120" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">JavaScript</text>
-        <text x="1158" y="120" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">9.3%</text>
+        <text x="1158" y="120" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">8.3%</text>
       </g>
       <g>
         <rect x="28" y="136" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
         <circle cx="44" cy="150" r="5" fill="#FF6B35" />
         <text x="58" y="154" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">HTML</text>
-        <text x="388" y="154" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">6.0%</text>
+        <text x="388" y="154" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">5.4%</text>
       </g>
       <g>
         <rect x="413" y="136" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
         <circle cx="429" cy="150" r="5" fill="#38BDF8" />
         <text x="443" y="154" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">CSS</text>
-        <text x="773" y="154" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">3.0%</text>
+        <text x="773" y="154" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">4.1%</text>
       </g>
       <g>
         <rect x="798" y="136" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
         <circle cx="814" cy="150" r="5" fill="#A855F7" />
         <text x="828" y="154" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">Kotlin</text>
-        <text x="1158" y="154" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">2.8%</text>
+        <text x="1158" y="154" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">2.5%</text>
       </g>
       <g>
         <rect x="28" y="170" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
         <circle cx="44" cy="184" r="5" fill="#F34B7D" />
         <text x="58" y="188" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">C++</text>
-        <text x="388" y="188" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">1.0%</text>
+        <text x="388" y="188" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">0.9%</text>
       </g>
       <g>
         <rect x="413" y="170" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
@@ -194,7 +194,7 @@
         <rect x="798" y="170" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
         <circle cx="814" cy="184" r="5" fill="#22C55E" />
         <text x="828" y="188" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">C#</text>
-        <text x="1158" y="188" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">0.4%</text>
+        <text x="1158" y="188" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">0.3%</text>
       </g>
   
   </g>
