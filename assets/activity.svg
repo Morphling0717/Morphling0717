@@ -411,10 +411,10 @@
       <g>
         <text x="794" y="263" class="mono" font-size="11.5" font-weight="600" fill="#68799E">FRI</text>
         <rect x="836" y="252" width="248" height="13" rx="3.5" fill="#131B33" />
-        <rect x="836" y="252" width="109" height="13" rx="3.5" fill="url(#act-xxr)">
-                 <animate attributeName="width" from="0" to="109" dur="0.85s" fill="freeze" />
+        <rect x="836" y="252" width="114" height="13" rx="3.5" fill="url(#act-xxr)">
+                 <animate attributeName="width" from="0" to="114" dur="0.85s" fill="freeze" />
                </rect>
-        <text x="1152" y="263" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#C5D2EE">49</text>
+        <text x="1152" y="263" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#C5D2EE">51</text>
       </g>
       <g>
         <text x="794" y="291" class="mono" font-size="11.5" font-weight="600" fill="#68799E">SAT</text>
