@@ -137,7 +137,7 @@
     </clipPath>
     <rect x="28" y="70" width="1144" height="20" rx="6" fill="#12182E" />
     <g clip-path="url(#lang-bar-clip)">
-      <rect x="28" y="70" width="615" height="20" fill="#3178C6" /><rect x="645" y="70" width="270" height="20" fill="#FF7043" /><rect x="917" y="70" width="93" height="20" fill="#F7DF1E" /><rect x="1012" y="70" width="59" height="20" fill="#FF6B35" /><rect x="1073" y="70" width="45" height="20" fill="#38BDF8" /><rect x="1120" y="70" width="27" height="20" fill="#A855F7" /><rect x="1149" y="70" width="8" height="20" fill="#F34B7D" /><rect x="1159" y="70" width="2" height="20" fill="#3776AB" /><rect x="1163" y="70" width="9" height="20" fill="#22C55E" />
+      <rect x="28" y="70" width="614" height="20" fill="#3178C6" /><rect x="644" y="70" width="271" height="20" fill="#FF7043" /><rect x="917" y="70" width="93" height="20" fill="#F7DF1E" /><rect x="1012" y="70" width="59" height="20" fill="#FF6B35" /><rect x="1073" y="70" width="45" height="20" fill="#38BDF8" /><rect x="1120" y="70" width="27" height="20" fill="#A855F7" /><rect x="1149" y="70" width="8" height="20" fill="#F34B7D" /><rect x="1159" y="70" width="2" height="20" fill="#3776AB" /><rect x="1163" y="70" width="9" height="20" fill="#22C55E" />
     </g>
     <rect x="28" y="70" width="1144" height="20" rx="6" fill="none" stroke="#2a3963" stroke-width="1" />
 
@@ -152,7 +152,7 @@
         <rect x="413" y="102" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
         <circle cx="429" cy="116" r="5" fill="#FF7043" />
         <text x="443" y="120" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">Rust</text>
-        <text x="773" y="120" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">23.8%</text>
+        <text x="773" y="120" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">23.9%</text>
       </g>
       <g>
         <rect x="798" y="102" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
@@ -164,7 +164,7 @@
         <rect x="28" y="136" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
         <circle cx="44" cy="150" r="5" fill="#FF6B35" />
         <text x="58" y="154" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">HTML</text>
-        <text x="388" y="154" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">5.4%</text>
+        <text x="388" y="154" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">5.3%</text>
       </g>
       <g>
         <rect x="413" y="136" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
