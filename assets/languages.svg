@@ -137,7 +137,7 @@
     </clipPath>
     <rect x="28" y="70" width="1144" height="20" rx="6" fill="#12182E" />
     <g clip-path="url(#lang-bar-clip)">
-      <rect x="28" y="70" width="560" height="20" fill="#3178C6" /><rect x="590" y="70" width="359" height="20" fill="#FF7043" /><rect x="951" y="70" width="80" height="20" fill="#F7DF1E" /><rect x="1033" y="70" width="51" height="20" fill="#FF6B35" /><rect x="1086" y="70" width="39" height="20" fill="#38BDF8" /><rect x="1127" y="70" width="23" height="20" fill="#A855F7" /><rect x="1152" y="70" width="7" height="20" fill="#F34B7D" /><rect x="1161" y="70" width="2" height="20" fill="#3776AB" /><rect x="1165" y="70" width="7" height="20" fill="#22C55E" />
+      <rect x="28" y="70" width="559" height="20" fill="#3178C6" /><rect x="589" y="70" width="360" height="20" fill="#FF7043" /><rect x="951" y="70" width="80" height="20" fill="#F7DF1E" /><rect x="1033" y="70" width="51" height="20" fill="#FF6B35" /><rect x="1086" y="70" width="39" height="20" fill="#38BDF8" /><rect x="1127" y="70" width="23" height="20" fill="#A855F7" /><rect x="1152" y="70" width="7" height="20" fill="#F34B7D" /><rect x="1161" y="70" width="2" height="20" fill="#3776AB" /><rect x="1165" y="70" width="7" height="20" fill="#22C55E" />
     </g>
     <rect x="28" y="70" width="1144" height="20" rx="6" fill="none" stroke="#2a3963" stroke-width="1" />
 
@@ -152,7 +152,7 @@
         <rect x="413" y="102" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
         <circle cx="429" cy="116" r="5" fill="#FF7043" />
         <text x="443" y="120" class="mono" font-size="12.5" font-weight="700" fill="#F2F6FF">Rust</text>
-        <text x="773" y="120" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">31.5%</text>
+        <text x="773" y="120" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#C5D2EE">31.6%</text>
       </g>
       <g>
         <rect x="798" y="102" width="374" height="28" rx="6" fill="#0d1224" stroke="#1c2645" stroke-width="0.9" />
